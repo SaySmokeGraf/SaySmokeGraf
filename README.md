@@ -2,7 +2,8 @@
 
 [![Telegram Badge](https://img.shields.io/badge/-telegram-26A5E4?style=flat&logo=Telegram&logoColor=white)](https://t.me/saysmokegraf)
 [![Gmail Badge](https://img.shields.io/badge/-gmail-C14438?style=flat&logo=Gmail&logoColor=white)](mailto:eadrozdov556@gmail.com)
-________________________________________________________________________
+
+## О себе
 
 Я Python-разработчик:
 
@@ -50,6 +51,8 @@ ________________________________________________________________________
 ![JWT](https://img.shields.io/badge/-JWT-222222?style=flat)
 ![OAuth2](https://img.shields.io/badge/-OAuth2-222222?style=flat)
 ![Modbus](https://img.shields.io/badge/-Modbus-222222?style=flat)
+![Manual coding](https://img.shields.io/badge/-Ручная%20разработка-444444?style=flat)
+![Codex](https://img.shields.io/badge/-Codex-10A37F?style=flat)
 ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat&logo=Claude&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VS%20Code-3776AB?style=flat)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=HTML5&logoColor=white)
